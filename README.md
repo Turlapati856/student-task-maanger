@@ -93,3 +93,15 @@ MongoDB is used to store student tasks.
 
 ## Author
 Student Task Manager Project
+
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add New Task
+![Add Task](screenshots/add-task.png)
+
+### Task Management
+![Task Management](screenshots/task-management.png)
